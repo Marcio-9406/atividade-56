@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Camiseta Branca",
+    "price": 49.90,
+    "image": "https://via.placeholder.com/250/FFFFFF/000000?text=Camiseta"
+  },
+  {
+    "id": 2,
+    "name": "Calça Jeans Azul",
+    "price": 129.90,
+    "image": "https://via.placeholder.com/250/0000FF/FFFFFF?text=Calça"
+  },
+  {
+    "id": 3,
+    "name": "Tênis Preto",
+    "price": 249.99,
+    "image": "https://via.placeholder.com/250/000000/FFFFFF?text=Tênis"
+  }
+]
