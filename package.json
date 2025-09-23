@@ -1,11 +1,18 @@
 {
+  "name": "mini-loja",
   "version": "1.0.0",
+  "description": "Mini loja com carrinho usando MongoDB",
+  "main": "server/index.js",
   "scripts": {
+    "start": "node server/index.js",
+    "test": "echo \"Erro: sem testes especificados\" && exit 1"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.20.0"
   },
-  "devDependencies": {
-    "nodemon": "^3.1.0"
-  }
+  "author": "Seu Nome",
+  "license": "MIT"
 }
